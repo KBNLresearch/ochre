@@ -1,3 +1,9 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/ochre>
+
 # Ochre
 
 Ochre is a toolbox for OCR post-correction. **Please note that this software is experimental and very much a work in progress!**
